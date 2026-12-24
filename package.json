@@ -1,0 +1,9 @@
+{
+  "name": "snvr-contracts",
+  "private": true,
+  "license": "MIT",
+  "devDependencies": {
+    "@oasisprotocol/sapphire-contracts": "0.2.18",
+    "hardhat": "2.29.1"
+  }
+}

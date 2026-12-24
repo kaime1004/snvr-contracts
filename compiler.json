@@ -1,0 +1,32 @@
+{
+  "solc": "0.8.24",
+  "solcLongVersion": "0.8.24+commit.e11b9ed9",
+  "optimizer": {
+    "enabled": false,
+    "runs": 200
+  },
+  "evmVersion": "paris",
+  "contracts": {
+    "SNVR": {
+      "address": "0x2a05B6Cb535031224ffe01f6654dF035c40DBE69",
+      "source": "contracts/SnvrToken.sol",
+      "contract": "SnvrToken",
+      "constructor": {
+        "domain": "app.snvr.org",
+        "initialSupply": "1000000000000000000"
+      }
+    },
+    "tSNVR": {
+      "address": "0xE4d0f4eE59726A33FB46607B5Dc8F17232CB42C0",
+      "source": "contracts/TSnvr.sol",
+      "contract": "TSnvr",
+      "constructor": {
+        "snvr": "0x2a05B6Cb535031224ffe01f6654dF035c40DBE69"
+      }
+    }
+  },
+  "dependency": {
+    "name": "@oasisprotocol/sapphire-contracts",
+    "version": "0.2.18"
+  }
+}
